@@ -43,7 +43,7 @@
         "method": "GET",
         "ret": "obj",
         "paytoqs": "ignore",
-        "url": "https://api.openweathermap.org/data/2.5/weather?q=Tangerang&appid=739469546b3be87863bd6391a62a9260&units=metric&lang=id",
+        "url": "https://api.openweathermap.org/data/2.5/weather?lat=-6.292711710577401&lon=106.64368219906969&appid=739469546b3be87863bd6391a62a9260&units=metric&lang=id",
         "tls": "",
         "persist": false,
         "proxy": "",
@@ -256,7 +256,7 @@
     {
         "id": "a2b3c4d5.e6f7a8",
         "type": "ui_tab",
-        "name": "Cuaca",
+        "name": "Cuaca Naturale N6/11",
         "icon": "wb_sunny",
         "disabled": false,
         "hidden": false
