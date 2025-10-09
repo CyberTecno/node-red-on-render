@@ -8,7 +8,7 @@ module.exports = {
     uiHost: "0.0.0.0",
 
     // Nama file flow utama
-    flowFile: "flow.json",
+    flowFile: "flows.json",
 
     // ===============================
     // 🔒 Login Admin (optional)
