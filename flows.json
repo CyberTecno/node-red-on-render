@@ -20,7 +20,7 @@
                 "vt": "str"
             }
         ],
-        "repeat": "60",
+        "repeat": "900",
         "crontab": "",
         "once": true,
         "onceDelay": 0.1,
