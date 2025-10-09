@@ -1,0 +1,17 @@
+{
+  "name": "node-red-on-render",
+  "version": "1.0.0",
+  "description": "Node-RED project for Render deployment",
+  "main": "node_modules/node-red/red.js",
+  "scripts": {
+    "start": "node node_modules/node-red/red.js -s settings.js -u ."
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "node-red": "^3.1.15"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "license": "MIT"
+}

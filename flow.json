@@ -1,0 +1,29 @@
+[
+    {
+        "id": "1a2b3c4d5e",
+        "type": "inject",
+        "z": "flow1",
+        "name": "Say Hello",
+        "props": [],
+        "repeat": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Hello Master 💖✨",
+        "payloadType": "str",
+        "x": 200,
+        "y": 200,
+        "wires": [["9f8e7d6c5b"]]
+    },
+    {
+        "id": "9f8e7d6c5b",
+        "type": "debug",
+        "z": "flow1",
+        "name": "Output",
+        "active": true,
+        "tosidebar": true,
+        "x": 400,
+        "y": 200,
+        "wires": []
+    }
+]
