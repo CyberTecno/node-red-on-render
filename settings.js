@@ -3,7 +3,7 @@ module.exports = {
     // 🔧 Basic Settings
     // ===============================
 
-    // Port dan host untuk Render atau lokal
+    // Port dan host (biar bisa jalan di Render & lokal)
     uiPort: process.env.PORT || 1880,
     uiHost: "0.0.0.0",
 
@@ -14,8 +14,7 @@ module.exports = {
     // 🔒 Login Admin (optional)
     // ===============================
     // Username: master
-    //Password: admin123
-
+    // Password: admin123
     adminAuth: {
         type: "credentials",
         users: [{
@@ -26,13 +25,21 @@ module.exports = {
     },
 
     // ===============================
-    // 💡 Global Context
+    // 💾 File Storage & Credentials
     // ===============================
-    // Bisa dipakai untuk menyimpan variabel global
-    functionGlobalContext: {},
+    credentialSecret: process.env.CREDENTIAL_SECRET || "supersecretkey",
 
     // ===============================
-    // 🧾 Logging
+    // 🧠 Editor Theme (optional)
+    // ===============================
+    editorTheme: {
+        projects: {
+            enabled: false
+        }
+    },
+
+    // ===============================
+    // ⚙️ Logging
     // ===============================
     logging: {
         console: {
@@ -41,5 +48,4 @@ module.exports = {
             audit: false
         }
     }
-}
-
+};
