@@ -87,13 +87,9 @@ Render will build and deploy automatically!
 
 Special thanks to:
 
-Node-RED
-
-  Team for this amazing tool
+Node-RED ~ Team for this amazing tool
   
-Render
-
-  for free hosting
+Render ~ for free hosting
   
 All open-source contributors who made cloud automation easy 💪
 
@@ -102,7 +98,9 @@ All open-source contributors who made cloud automation easy 💪
 
 This project is licensed under the MIT License.
 
-You can freely modify, distribute, and use it — just keep this credit. 💞
+You can freely modify, distribute, and use it 
+
+just keep this credit. 💞
 
 ---
 
